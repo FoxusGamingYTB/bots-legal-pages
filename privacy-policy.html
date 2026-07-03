@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de Confidentialité</title>
+<style>
+  :root {
+    --bg: #15161a;
+    --panel: #1c1e24;
+    --text: #e8e6e1;
+    --muted: #9a9a9f;
+    --accent: #6ce0a0;
+    --border: #2a2c33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+  }
+  p, li { color: #cfcfd4; font-size: 15px; }
+  ul { padding-left: 20px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  th { color: var(--muted); font-weight: 600; }
+  code {
+    background: #26282f;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Document légal</div>
+  <h1>Politique de Confidentialité</h1>
+  <div class="updated">Dernière mise à jour : <span id="date"></span></div>
+
+  <p>Cette politique explique quelles données sont collectées par les bots Discord <b>Bot Musique</b>, <b>Bot Punchlines</b> et <b>Bot OpenFront</b> (ci-après « les Bots »), et comment elles sont utilisées.</p>
+
+  <h2>1. Données collectées</h2>
+  <p>Les Bots collectent un minimum de données, strictement nécessaires à leur fonctionnement :</p>
+
+  <div class="card">
+    <table>
+      <tr><th>Donnée</th><th>Utilisation</th></tr>
+      <tr><td>Nom d'utilisateur / ID Discord</td><td>Identifier qui déclenche une commande (ex : qui a lancé une musique)</td></tr>
+      <tr><td>ID du serveur / salon</td><td>Savoir où exécuter une action ou envoyer un contenu</td></tr>
+      <tr><td>Contenu des commandes</td><td>Traiter la demande (ex : nom de la musique demandée)</td></tr>
+    </table>
+  </div>
+
+  <p>Les Bots ne collectent <b>aucune donnée sensible</b> : pas d'e-mail, pas d'adresse IP stockée durablement, pas de contenu de messages privés, pas de données de paiement.</p>
+
+  <h2>2. Comment les données sont utilisées</h2>
+  <ul>
+    <li>Faire fonctionner les commandes en temps réel (lecture musicale, envoi de punchlines, partage de vidéos)</li>
+    <li>Éventuellement afficher un pseudo dans un message de réponse du bot (ex : « Musique demandée par X »)</li>
+  </ul>
+  <p>Ces données ne sont pas revendues, ni partagées avec des tiers à des fins commerciales.</p>
+
+  <h2>3. Conservation des données</h2>
+  <p>Les Bots ne conservent pas d'historique permanent des utilisateurs. Les informations (pseudo, commande) ne sont utilisées que le temps de traiter la demande en cours et ne sont pas stockées dans une base de données à long terme, sauf mention contraire ci-dessous : <code>[précise ici si tu stockes par ex. une file d'attente musicale ou des logs, et pendant combien de temps]</code>.</p>
+
+  <h2>4. Partage avec des tiers</h2>
+  <p>Le Bot Musique peut interroger des services externes (ex : YouTube, Spotify) pour récupérer le contenu audio demandé. Ces services ont leurs propres politiques de confidentialité, indépendantes de celle-ci. Aucune autre donnée n'est transmise à des tiers.</p>
+
+  <h2>5. Vos droits</h2>
+  <p>Vous pouvez à tout moment demander la suppression des données vous concernant (le cas échéant) en contactant l'administrateur via Discord. Vous pouvez également retirer un Bot de votre serveur à tout moment, ce qui stoppe toute collecte future.</p>
+
+  <h2>6. Sécurité</h2>
+  <p>Des mesures raisonnables sont prises pour protéger les données traitées par les Bots contre un accès non autorisé. Aucun système n'étant infaillible, une sécurité absolue ne peut être garantie.</p>
+
+  <h2>7. Modifications de cette politique</h2>
+  <p>Cette politique peut être mise à jour. La date de dernière modification est indiquée en haut de cette page.</p>
+
+  <h2>8. Contact</h2>
+  <p>Pour toute question ou demande relative à vos données, contacte l'administrateur via Discord : <code>[ton pseudo Discord ou serveur de support ici]</code>.</p>
+
+  <footer>
+    Document généré à titre de modèle simple, adapté à des bots collectant uniquement pseudos/ID Discord. Adapte les sections en gras/entre crochets selon ton usage réel.
+  </footer>
+</div>
+<script>
+  document.getElementById('date').textContent = new Date().toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' });
+</script>
+</body>
+</html>

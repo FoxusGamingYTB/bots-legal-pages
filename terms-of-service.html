@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditions d'Utilisation</title>
+<style>
+  :root {
+    --bg: #15161a;
+    --panel: #1c1e24;
+    --text: #e8e6e1;
+    --muted: #9a9a9f;
+    --accent: #6c8ef5;
+    --border: #2a2c33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+  }
+  p, li { color: #cfcfd4; font-size: 15px; }
+  ul { padding-left: 20px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .bot-list { display: grid; gap: 10px; margin-top: 12px; }
+  .bot {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    font-size: 14px;
+  }
+  .bot b { color: var(--text); min-width: 130px; display: inline-block; }
+  code {
+    background: #26282f;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Document légal</div>
+  <h1>Conditions d'Utilisation</h1>
+  <div class="updated">Dernière mise à jour : <span id="date"></span></div>
+
+  <p>Ces Conditions d'Utilisation régissent l'accès et l'usage des bots Discord suivants (ci-après « les Bots ») :</p>
+
+  <div class="card bot-list">
+    <div class="bot"><b>Bot Musique</b> lecture de musique dans les salons vocaux</div>
+    <div class="bot"><b>Bot Punchlines</b> envoi de punchlines/blagues dans les salons textuels</div>
+    <div class="bot"><b>Bot OpenFront</b> partage de vidéos OpenFront dans un salon dédié</div>
+  </div>
+
+  <p>En invitant un Bot sur votre serveur Discord ou en l'utilisant, vous acceptez les présentes conditions.</p>
+
+  <h2>1. Description du service</h2>
+  <p>Les Bots sont des outils gratuits fournis « en l'état », sans garantie de disponibilité, de performance ou d'absence d'erreurs. Ils peuvent être mis à jour, modifiés ou interrompus à tout moment, sans préavis.</p>
+
+  <h2>2. Utilisation acceptable</h2>
+  <p>Vous vous engagez à ne pas utiliser les Bots pour :</p>
+  <ul>
+    <li>Enfreindre les <a href="https://discord.com/terms" target="_blank" rel="noopener">Conditions d'Utilisation de Discord</a> ou ses <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Guidelines</a></li>
+    <li>Diffuser du contenu illégal, haineux, ou portant atteinte aux droits d'autrui</li>
+    <li>Tenter de perturber, surcharger ou compromettre le fonctionnement des Bots</li>
+    <li>Utiliser les Bots à des fins de spam ou d'abus automatisé</li>
+  </ul>
+
+  <h2>3. Contenu diffusé</h2>
+  <p>Le Bot Musique diffuse du contenu audio à la demande des utilisateurs ; le Bot Punchlines diffuse des textes humoristiques préparés à l'avance ou générés ; le Bot OpenFront relaie des vidéos liées au jeu OpenFront. L'administrateur des Bots ne garantit pas l'exactitude, la légalité ou la pertinence de tout contenu tiers relayé (musique, vidéos) et décline toute responsabilité quant à son usage par les utilisateurs.</p>
+
+  <h2>4. Suspension et suppression</h2>
+  <p>L'accès à un Bot peut être suspendu ou retiré d'un serveur, à tout moment et sans préavis, en cas de non-respect des présentes conditions, d'abus, ou pour toute autre raison légitime (maintenance, arrêt du projet, etc.).</p>
+
+  <h2>5. Limitation de responsabilité</h2>
+  <p>Les Bots sont proposés à titre non commercial et bénévole. Dans la limite permise par la loi, l'administrateur ne pourra être tenu responsable d'un quelconque dommage direct ou indirect résultant de l'utilisation ou de l'impossibilité d'utiliser les Bots.</p>
+
+  <h2>6. Modifications</h2>
+  <p>Ces conditions peuvent être modifiées à tout moment. La poursuite de l'utilisation des Bots après modification vaut acceptation des nouvelles conditions.</p>
+
+  <h2>7. Contact</h2>
+  <p>Pour toute question concernant ces conditions, vous pouvez contacter l'administrateur via Discord : <code>[ton pseudo Discord ou serveur de support ici]</code>.</p>
+
+  <footer>
+    Document généré à titre de modèle simple. Adapte les sections en gras selon ton projet (nom des bots, contact, hébergeur).
+  </footer>
+</div>
+<script>
+  document.getElementById('date').textContent = new Date().toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' });
+</script>
+</body>
+</html>
